@@ -1,0 +1,26 @@
+1,Pancakes,15.5,BREAKFAST,src/images/pancakes.jpg
+2,Omelet,12.0,BREAKFAST,src/images/omelet.jpg
+3,Chicken Curry,28.0,MAIN_COURSE,src/images/chicken_curry.jpg
+4,Pasta Carbonara,30.0,MAIN_COURSE,src/images/carbonara.jpg
+5,Cheesecake,18.0,DRINKS_DESSERT,src/images/cheesecake.jpg
+6,Tiramisu,20.0,DRINKS_DESSERT,src/images/tiramisu.jpg
+7,French Toast,14.5,BREAKFAST,src/images/french_toast.jpg
+8,Avocado Toast,16.0,BREAKFAST,src/images/avocado_toast.png
+9,Scrambled Eggs,11.0,BREAKFAST,src/images/eggs.jpg
+10,Smoothie Bowl,17.0,BREAKFAST,src/images/smoothie_bowl.jpg
+11,Grilled Salmon,34.0,MAIN_COURSE,src/images/grilled_salmon.jpg
+12,Beef Steak,45.0,MAIN_COURSE,src/images/beef.jpg
+13,Vegetable Stir Fry,25.0,MAIN_COURSE,src/images/vegetable.jpg
+14,Margherita Pizza,27.0,MAIN_COURSE,src/images/pizza.jpg
+15,Burger Deluxe,32.0,MAIN_COURSE,src/images/burger.jpg
+16,Caesar Salad,22.0,MAIN_COURSE,src/images/salad.jpg
+17,Chocolate Cake,19.0,DRINKS_DESSERT,src/images/chocolate_cake.jpg
+18,Fruit Tart,17.5,DRINKS_DESSERT,src/images/fruit_tart.jpg
+19,Apple Pie,16.0,DRINKS_DESSERT,src/images/apple_pie.jpg
+20,Espresso,9.0,DRINKS_DESSERT,src/images/espresso.jpg
+21,Cappuccino,12.0,DRINKS_DESSERT,src/images/cappuccino.jpg
+22,Latte,13.0,DRINKS_DESSERT,src/images/latte.jpg
+23,Lemonade,9.5,DRINKS_DESSERT,src/images/lemonade.jpg
+24,Strawberry Milkshake,14.0,DRINKS_DESSERT,src/images/milkshake.jpg
+25,Ice Cream Bowl,18.0,DRINKS_DESSERT,src/images/ice_cream.jpg
+26,Crepes with Nutella,19.0,DRINKS_DESSERT,src/images/crepes.jpg

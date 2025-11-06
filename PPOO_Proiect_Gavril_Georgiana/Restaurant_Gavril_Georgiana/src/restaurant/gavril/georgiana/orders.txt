@@ -1,0 +1,370 @@
+Order 1 - 2025-10-25T22:00:56.307133900
+4
+Pasta Carbonara
+src/images/vintage.png
+MAIN_COURSE
+30.0
+3
+Chicken Curry
+src/images/vintage.png
+MAIN_COURSE
+28.0
+
+Order 2 - 2025-10-25T22:01:16.156942900
+1
+Pancakes
+src/images/vintage.png
+BREAKFAST
+15.5
+2
+Omelet
+src/images/vintage.png
+BREAKFAST
+12.0
+2
+Omelet
+src/images/vintage.png
+BREAKFAST
+12.0
+
+Order 3 - 2025-10-25T22:02:34.308103900
+6
+Tiramisu
+src/images/vintage.png
+DRINKS_DESSERT
+20.0
+
+Order 4 - 2025-10-26T22:28:37.706434900
+3
+Chicken Curry
+src/images/vintage.png
+MAIN_COURSE
+28.0
+4
+Pasta Carbonara
+src/images/vintage.png
+MAIN_COURSE
+30.0
+6
+Tiramisu
+src/images/vintage.png
+DRINKS_DESSERT
+20.0
+
+Order 5 - 2025-10-27T19:03:10.542892800
+4
+Pasta Carbonara
+src/images/vintage.png
+MAIN_COURSE
+30.0
+3
+Chicken Curry
+src/images/vintage.png
+MAIN_COURSE
+28.0
+
+Order 6 - 2025-10-27T19:06:20.962899600
+4
+Pasta Carbonara
+src/images/vintage.png
+MAIN_COURSE
+30.0
+3
+Chicken Curry
+src/images/vintage.png
+MAIN_COURSE
+28.0
+
+Order 7 - 2025-10-27T19:07:10.504057100
+5
+Cheesecake
+src/images/vintage.png
+DRINKS_DESSERT
+18.0
+
+Order 8 - 2025-11-03T17:14:51.505834600
+2
+Omelet
+src/images/vintage.png
+BREAKFAST
+12.0
+
+Order 9 - 2025-11-03T18:37:13.959623
+1
+Pancakes
+src/images/vintage.png
+BREAKFAST
+15.5
+
+Order 10 - 2025-11-03T18:45:17.913086600
+3
+Chicken Curry
+src/images/vintage.png
+MAIN_COURSE
+28.0
+
+Order 11 - 2025-11-03T18:54:20.750941100
+5
+Cheesecake
+src/images/vintage.png
+DRINKS_DESSERT
+18.0
+
+Order 12 - 2025-11-03T18:54:49.995825200
+6
+Tiramisu
+src/images/vintage.png
+DRINKS_DESSERT
+20.0
+
+Order 13 - 2025-11-03T18:56:47.636017600
+6
+Tiramisu
+src/images/vintage.png
+DRINKS_DESSERT
+20.0
+
+Order 14 - 2025-11-03T19:17:03.655077400
+5
+Cheesecake
+src/images/vintage.png
+DRINKS_DESSERT
+18.0
+
+Order 15 - 2025-11-03T20:08:01.336508400
+5
+Cheesecake
+src/images/vintage.png
+DRINKS_DESSERT
+18.0
+6
+Tiramisu
+src/images/vintage.png
+DRINKS_DESSERT
+20.0
+
+Order 16 - 2025-11-03T20:09:25.534513300
+2
+Omelet
+src/images/vintage.png
+BREAKFAST
+12.0
+
+Order 17 - 2025-11-04T17:01:35.373592100
+20
+Brownie Sundae
+src/images/vintage.png
+DRINKS_DESSERT
+21.0
+19
+Apple Pie
+src/images/vintage.png
+DRINKS_DESSERT
+16.0
+23
+Latte
+src/images/vintage.png
+DRINKS_DESSERT
+13.0
+22
+Cappuccino
+src/images/vintage.png
+DRINKS_DESSERT
+12.0
+
+Order 18 - 2025-11-04T17:12:07.183487800
+17
+Chocolate Cake
+src/images/vintage.png
+DRINKS_DESSERT
+19.0
+20
+Brownie Sundae
+src/images/vintage.png
+DRINKS_DESSERT
+21.0
+1
+Pancakes
+src/images/vintage.png
+BREAKFAST
+15.5
+
+Order 19 - 2025-11-04T17:13:50.359854700
+16
+Caesar Salad
+src/images/vintage.png
+MAIN_COURSE
+22.0
+15
+Burger Deluxe
+src/images/vintage.png
+MAIN_COURSE
+32.0
+14
+Margherita Pizza
+src/images/vintage.png
+MAIN_COURSE
+27.0
+
+Order 20 - 2025-11-04T17:15:25.342434400
+12
+Beef Steak
+src/images/vintage.png
+MAIN_COURSE
+45.0
+
+Order 21 - 2025-11-04T17:23:53.505078700
+10
+Smoothie Bowl
+src/images/vintage.png
+BREAKFAST
+17.0
+9
+Scrambled Eggs
+src/images/vintage.png
+BREAKFAST
+11.0
+23
+Latte
+src/images/vintage.png
+DRINKS_DESSERT
+13.0
+
+Order 22 - 2025-11-04T17:25:47.052273300
+16
+Caesar Salad
+src/images/vintage.png
+MAIN_COURSE
+22.0
+15
+Burger Deluxe
+src/images/vintage.png
+MAIN_COURSE
+32.0
+
+Order 23 - 2025-11-04T17:27:02.609751700
+19
+Apple Pie
+src/images/vintage.png
+DRINKS_DESSERT
+16.0
+18
+Fruit Tart
+src/images/vintage.png
+DRINKS_DESSERT
+17.5
+
+Order 24 - 2025-11-04T18:01:34.476811
+9
+Scrambled Eggs
+src/images/vintage.png
+BREAKFAST
+11.0
+10
+Smoothie Bowl
+src/images/vintage.png
+BREAKFAST
+17.0
+20
+Brownie Sundae
+src/images/vintage.png
+DRINKS_DESSERT
+21.0
+
+Order 25 - 2025-11-04T20:45:54.572846100
+13
+Vegetable Stir Fry
+src/images/vintage.png
+MAIN_COURSE
+25.0
+14
+Margherita Pizza
+src/images/vintage.png
+MAIN_COURSE
+27.0
+11
+Grilled Salmon
+src/images/vintage.png
+MAIN_COURSE
+34.0
+
+Order 26 - 2025-11-05T20:35:56.386552100
+10
+Smoothie Bowl
+src/images/vintage.png
+BREAKFAST
+17.0
+9
+Scrambled Eggs
+src/images/vintage.png
+BREAKFAST
+11.0
+29
+Ice Cream Bowl
+src/images/vintage.png
+DRINKS_DESSERT
+18.0
+
+Order 27 - 2025-11-06T21:44:24.254701200
+11
+Grilled Salmon
+src/images/grilled_salmon.jpg
+MAIN_COURSE
+34.0
+14
+Margherita Pizza
+src/images/pizza.jpg
+MAIN_COURSE
+27.0
+17
+Chocolate Cake
+src/images/chocolate_cake.jpg
+DRINKS_DESSERT
+19.0
+
+Order 28 - 2025-11-06T22:30:29.073084900
+10
+Smoothie Bowl
+src/images/smoothie_bowl.jpg
+BREAKFAST
+17.0
+16
+Caesar Salad
+src/images/salad.jpg
+MAIN_COURSE
+22.0
+20
+Espresso
+src/images/espresso.jpg
+DRINKS_DESSERT
+9.0
+23
+Lemonade
+src/images/lemonade.jpg
+DRINKS_DESSERT
+9.5
+
+Order 29 - 2025-11-06T22:31:35.523440900
+17
+Chocolate Cake
+src/images/chocolate_cake.jpg
+DRINKS_DESSERT
+19.0
+21
+Cappuccino
+src/images/cappuccino.jpg
+DRINKS_DESSERT
+12.0
+
+Order 30 - 2025-11-06T22:31:52.463329100
+12
+Beef Steak
+src/images/beef.jpg
+MAIN_COURSE
+45.0
+13
+Vegetable Stir Fry
+src/images/vegetable.jpg
+MAIN_COURSE
+25.0
+
